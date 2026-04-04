@@ -1,8 +1,9 @@
 // src/App.js
 import SkillList from './SkillList';
 import Counter from './Counter';
-import ContactForm from './ContactForm';  // Add this import
-import TodoList from './TodoList'; // Add <TodoList /> to your App component
+import ContactForm from './ContactForm';
+import TodoList from './TodoList';
+import Weather from './Weather';  // Add this import
 
 function Profile() {
   return (
@@ -26,8 +27,9 @@ function App() {
       <Profile />
       <SkillList />
       <Counter />
-      <ContactForm />  {/* Add this line */}
+      <ContactForm />
       <TodoList />
+      <Weather />  {/* Add this line */}
     </div>
   );
 }
